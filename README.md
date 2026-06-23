@@ -158,14 +158,14 @@ Important outputs:
 
 ## Current Results
 
-The included outputs cover 19 exam days.
+The included outputs cover 19 exam days. The main paper reports the following aggregate results.
 
-| Case | Rooms before | Rooms after | Rooms saved | Reduction | Timeout sessions |
+| Method | Rooms before | Rooms after | Rooms saved | Reduction | Timeout sessions |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Case 1 | 3,392 | 1,663 | 1,729 | 50.97% | 8 |
-| Case 2 | 3,392 | 1,642 | 1,750 | 51.59% | 7 |
-
-Case 2 achieves a slightly larger reduction because it can select from all valid rooms on the same campus instead of being limited to the rooms used in the original schedule.
+| Greedy-1 | 3,392 | 2,041 | 1,351 | 39.8% | 0 |
+| ILP-1 | 3,392 | 1,895 | 1,497 | 44.1% | 8 |
+| Greedy-2 | 3,392 | 1,907 | 1,485 | 44.8% | 0 |
+| ILP-2 | 3,392 | 1,868 | 1,524 | 44.9% | 7 |
 
 ## Notes
 
